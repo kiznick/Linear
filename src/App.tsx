@@ -63,7 +63,7 @@ function App() {
 			answer.push('Property 4 is satisfied; all entries in the column above a leading 1 are 0')
 		} else {
 			answer.push('Property 4 is violated; there is an entry in the column above a leading 1 that is not 0')
-			vioatedProperty.push('4')
+			// vioatedProperty.push('4')
 		}
 
 		if (isP1Satisfied && isP2Satisfied && isP3Satisfied && isP4Satisfied) {
